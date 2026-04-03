@@ -144,14 +144,6 @@ project/
 
 ---
 
-## 🎯 Interview Explanation
-
-> This project demonstrates how to design a relational system in MongoDB using Mongoose.
-> I used ObjectId references to model relationships and populate to retrieve linked data efficiently.
-> I also handled edge cases like preventing deletion of authors/categories with existing books.
-
----
-
 ## 🚀 Getting Started
 
 ### 1. Clone Repository
